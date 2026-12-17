@@ -1,0 +1,532 @@
+{
+ "source": "tt_gf_wrapper.oas.tt_gf_wrapper.precheck.20261211_140331.output.oas",
+ "sha1": "70dcb3420369fea37819c8f55231cdcf3c5b975e",
+ "die_um": [
+  3932.0,
+  5122.0
+ ],
+ "pad_opening_layer": [
+  37,
+  0
+ ],
+ "pads": [
+  {
+   "cell": "gf180mcu_ocd_io__in_s",
+   "x": 526.0,
+   "y": 58.0,
+   "label": "pad_raw[0]",
+   "ring_index": 0
+  },
+  {
+   "cell": "gf180mcu_ocd_io__in_s",
+   "x": 706.0,
+   "y": 58.0,
+   "label": "pad_raw[1]",
+   "ring_index": 1
+  },
+  {
+   "cell": "gf180mcu_ocd_io__in_s",
+   "x": 886.0,
+   "y": 58.0,
+   "label": "pad_raw[2]",
+   "ring_index": 2
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 1066.0,
+   "y": 58.0,
+   "label": null,
+   "ring_index": 3
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 1246.0,
+   "y": 58.0,
+   "label": null,
+   "ring_index": 4
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 1426.0,
+   "y": 58.0,
+   "label": null,
+   "ring_index": 5
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 1606.0,
+   "y": 58.0,
+   "label": null,
+   "ring_index": 6
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 1786.0,
+   "y": 58.0,
+   "label": null,
+   "ring_index": 7
+  },
+  {
+   "cell": "gf180mcu_ocd_io__dvss",
+   "x": 1966.0,
+   "y": 58.0,
+   "label": "dvss",
+   "ring_index": 8
+  },
+  {
+   "cell": "gf180mcu_ocd_io__bi_24t",
+   "x": 2146.0,
+   "y": 58.0,
+   "label": "pad_raw[9]",
+   "ring_index": 9
+  },
+  {
+   "cell": "gf180mcu_ocd_io__bi_24t",
+   "x": 2326.0,
+   "y": 58.0,
+   "label": "pad_raw[10]",
+   "ring_index": 10
+  },
+  {
+   "cell": "gf180mcu_ocd_io__bi_24t",
+   "x": 2506.0,
+   "y": 58.0,
+   "label": "pad_raw[11]",
+   "ring_index": 11
+  },
+  {
+   "cell": "gf180mcu_ocd_io__bi_24t",
+   "x": 2686.0,
+   "y": 58.0,
+   "label": "pad_raw[12]",
+   "ring_index": 12
+  },
+  {
+   "cell": "gf180mcu_ocd_io__bi_24t",
+   "x": 2866.0,
+   "y": 58.0,
+   "label": "pad_raw[13]",
+   "ring_index": 13
+  },
+  {
+   "cell": "gf180mcu_ocd_io__bi_24t",
+   "x": 3046.0,
+   "y": 58.0,
+   "label": "pad_raw[14]",
+   "ring_index": 14
+  },
+  {
+   "cell": "gf180mcu_ocd_io__bi_24t",
+   "x": 3226.0,
+   "y": 58.0,
+   "label": "pad_raw[15]",
+   "ring_index": 15
+  },
+  {
+   "cell": "gf180mcu_ocd_io__bi_24t",
+   "x": 3406.0,
+   "y": 58.0,
+   "label": "pad_raw[16]",
+   "ring_index": 16
+  },
+  {
+   "cell": "gf180mcu_ocd_io__dvdd",
+   "x": 3874.0,
+   "y": 556.5,
+   "label": "dvdd",
+   "ring_index": 17
+  },
+  {
+   "cell": "gf180mcu_ocd_io__dvss",
+   "x": 3874.0,
+   "y": 767.5,
+   "label": "dvss",
+   "ring_index": 18
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 3874.0,
+   "y": 978.5,
+   "label": "pad_raw[19]",
+   "ring_index": 19
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 3874.0,
+   "y": 1189.5,
+   "label": "pad_raw[20]",
+   "ring_index": 20
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 3874.0,
+   "y": 1400.5,
+   "label": "pad_raw[21]",
+   "ring_index": 21
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 3874.0,
+   "y": 1611.5,
+   "label": "pad_raw[22]",
+   "ring_index": 22
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 3874.0,
+   "y": 1822.5,
+   "label": "pad_raw[23]",
+   "ring_index": 23
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 3874.0,
+   "y": 2033.5,
+   "label": "pad_raw[24]",
+   "ring_index": 24
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 3874.0,
+   "y": 2244.5,
+   "label": "vapwr",
+   "ring_index": 25
+  },
+  {
+   "cell": "gf180mcu_ocd_io__dvss",
+   "x": 3874.0,
+   "y": 2455.5,
+   "label": "dvss",
+   "ring_index": 26
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 3874.0,
+   "y": 2666.5,
+   "label": "pad_raw[27]",
+   "ring_index": 27
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 3874.0,
+   "y": 2877.5,
+   "label": "pad_raw[28]",
+   "ring_index": 28
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 3874.0,
+   "y": 3088.5,
+   "label": "pad_raw[29]",
+   "ring_index": 29
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 3874.0,
+   "y": 3299.5,
+   "label": "pad_raw[30]",
+   "ring_index": 30
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 3874.0,
+   "y": 3510.5,
+   "label": "pad_raw[31]",
+   "ring_index": 31
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 3874.0,
+   "y": 3721.5,
+   "label": "pad_raw[32]",
+   "ring_index": 32
+  },
+  {
+   "cell": "gf180mcu_ocd_io__vss",
+   "x": 3874.0,
+   "y": 3932.5,
+   "label": "vgnd",
+   "ring_index": 33
+  },
+  {
+   "cell": "gf180mcu_ocd_io__vdd",
+   "x": 3874.0,
+   "y": 4143.5,
+   "label": "vdpwr",
+   "ring_index": 34
+  },
+  {
+   "cell": "gf180mcu_ocd_io__dvss",
+   "x": 3874.0,
+   "y": 4354.5,
+   "label": "dvss",
+   "ring_index": 35
+  },
+  {
+   "cell": "gf180mcu_ocd_io__dvdd",
+   "x": 3874.0,
+   "y": 4565.5,
+   "label": "dvdd",
+   "ring_index": 36
+  },
+  {
+   "cell": "gf180mcu_ocd_io__bi_24t",
+   "x": 3406.0,
+   "y": 5064.0,
+   "label": "pad_raw[37]",
+   "ring_index": 37
+  },
+  {
+   "cell": "gf180mcu_ocd_io__bi_24t",
+   "x": 3226.0,
+   "y": 5064.0,
+   "label": "pad_raw[38]",
+   "ring_index": 38
+  },
+  {
+   "cell": "gf180mcu_ocd_io__bi_24t",
+   "x": 3046.0,
+   "y": 5064.0,
+   "label": "pad_raw[39]",
+   "ring_index": 39
+  },
+  {
+   "cell": "gf180mcu_ocd_io__bi_24t",
+   "x": 2866.0,
+   "y": 5064.0,
+   "label": "pad_raw[40]",
+   "ring_index": 40
+  },
+  {
+   "cell": "gf180mcu_ocd_io__bi_24t",
+   "x": 2686.0,
+   "y": 5064.0,
+   "label": "pad_raw[41]",
+   "ring_index": 41
+  },
+  {
+   "cell": "gf180mcu_ocd_io__bi_24t",
+   "x": 2506.0,
+   "y": 5064.0,
+   "label": "pad_raw[42]",
+   "ring_index": 42
+  },
+  {
+   "cell": "gf180mcu_ocd_io__bi_24t",
+   "x": 2326.0,
+   "y": 5064.0,
+   "label": "pad_raw[43]",
+   "ring_index": 43
+  },
+  {
+   "cell": "gf180mcu_ocd_io__bi_24t",
+   "x": 2146.0,
+   "y": 5064.0,
+   "label": "pad_raw[44]",
+   "ring_index": 44
+  },
+  {
+   "cell": "gf180mcu_ocd_io__dvss",
+   "x": 1966.0,
+   "y": 5064.0,
+   "label": "dvss",
+   "ring_index": 45
+  },
+  {
+   "cell": "gf180mcu_ocd_io__in_c",
+   "x": 1786.0,
+   "y": 5064.0,
+   "label": "pad_raw[46]",
+   "ring_index": 46
+  },
+  {
+   "cell": "gf180mcu_ocd_io__in_c",
+   "x": 1606.0,
+   "y": 5064.0,
+   "label": "pad_raw[47]",
+   "ring_index": 47
+  },
+  {
+   "cell": "gf180mcu_ocd_io__in_c",
+   "x": 1426.0,
+   "y": 5064.0,
+   "label": "pad_raw[48]",
+   "ring_index": 48
+  },
+  {
+   "cell": "gf180mcu_ocd_io__in_c",
+   "x": 1246.0,
+   "y": 5064.0,
+   "label": "pad_raw[49]",
+   "ring_index": 49
+  },
+  {
+   "cell": "gf180mcu_ocd_io__in_c",
+   "x": 1066.0,
+   "y": 5064.0,
+   "label": "pad_raw[50]",
+   "ring_index": 50
+  },
+  {
+   "cell": "gf180mcu_ocd_io__in_c",
+   "x": 886.0,
+   "y": 5064.0,
+   "label": "pad_raw[51]",
+   "ring_index": 51
+  },
+  {
+   "cell": "gf180mcu_ocd_io__in_c",
+   "x": 706.0,
+   "y": 5064.0,
+   "label": "pad_raw[52]",
+   "ring_index": 52
+  },
+  {
+   "cell": "gf180mcu_ocd_io__in_c",
+   "x": 526.0,
+   "y": 5064.0,
+   "label": "pad_raw[53]",
+   "ring_index": 53
+  },
+  {
+   "cell": "gf180mcu_ocd_io__in_c",
+   "x": 58.0,
+   "y": 4565.5,
+   "label": "pad_raw[54]",
+   "ring_index": 54
+  },
+  {
+   "cell": "gf180mcu_ocd_io__in_c",
+   "x": 58.0,
+   "y": 4354.5,
+   "label": "pad_raw[55]",
+   "ring_index": 55
+  },
+  {
+   "cell": "gf180mcu_ocd_io__dvss",
+   "x": 58.0,
+   "y": 4143.5,
+   "label": "dvss",
+   "ring_index": 56
+  },
+  {
+   "cell": "gf180mcu_ocd_io__dvdd",
+   "x": 58.0,
+   "y": 3932.5,
+   "label": "dvdd",
+   "ring_index": 57
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 58.0,
+   "y": 3721.5,
+   "label": "pad_raw[58]",
+   "ring_index": 58
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 58.0,
+   "y": 3510.5,
+   "label": "pad_raw[59]",
+   "ring_index": 59
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 58.0,
+   "y": 3299.5,
+   "label": "pad_raw[60]",
+   "ring_index": 60
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 58.0,
+   "y": 3088.5,
+   "label": "pad_raw[61]",
+   "ring_index": 61
+  },
+  {
+   "cell": "gf180mcu_ocd_io__dvss",
+   "x": 58.0,
+   "y": 2877.5,
+   "label": "dvss",
+   "ring_index": 62
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 58.0,
+   "y": 2666.5,
+   "label": "vapwr",
+   "ring_index": 63
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 58.0,
+   "y": 2455.5,
+   "label": "pad_raw[64]",
+   "ring_index": 64
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 58.0,
+   "y": 2244.5,
+   "label": "pad_raw[65]",
+   "ring_index": 65
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 58.0,
+   "y": 2033.5,
+   "label": "pad_raw[66]",
+   "ring_index": 66
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 58.0,
+   "y": 1822.5,
+   "label": "pad_raw[67]",
+   "ring_index": 67
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 58.0,
+   "y": 1611.5,
+   "label": "pad_raw[68]",
+   "ring_index": 68
+  },
+  {
+   "cell": "gf180mcu_ocd_io__asig_5p0",
+   "x": 58.0,
+   "y": 1400.5,
+   "label": "pad_raw[69]",
+   "ring_index": 69
+  },
+  {
+   "cell": "gf180mcu_ocd_io__vss",
+   "x": 58.0,
+   "y": 1189.5,
+   "label": "vgnd",
+   "ring_index": 70
+  },
+  {
+   "cell": "gf180mcu_ocd_io__vdd",
+   "x": 58.0,
+   "y": 978.5,
+   "label": "vdpwr",
+   "ring_index": 71
+  },
+  {
+   "cell": "gf180mcu_ocd_io__dvss",
+   "x": 58.0,
+   "y": 767.5,
+   "label": "dvss",
+   "ring_index": 72
+  },
+  {
+   "cell": "gf180mcu_ocd_io__dvdd",
+   "x": 58.0,
+   "y": 556.5,
+   "label": "dvdd",
+   "ring_index": 73
+  }
+ ]
+}

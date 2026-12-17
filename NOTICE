@@ -1,0 +1,39 @@
+ttboat26-3d-viewer
+Copyright 2026 Tiny Tapeout B.V.
+
+Licensed under the Apache License, Version 2.0 (see LICENSE). This product includes or is
+built from the third-party material below.
+
+1. gf180-ws-run3 3D viewer generator
+   vendor/gf180-ws-run3/build_3d_viewer.py is a modified copy of scripts/build_3d_viewer.py from
+   https://github.com/2AMLogic/gf180-ws-run3 at the commit in vendor/gf180-ws-run3/UPSTREAM_COMMIT.
+   Copyright the gf180-ws-run3 authors (2AM Logic; see AUTHORS.md in that repository).
+   Apache License 2.0 (vendor/gf180-ws-run3/LICENSE). The changes are listed at the top of the
+   file. three_viewer_deps.min.js.gz and LICENSE-three.txt are unmodified copies from the same
+   repository.
+
+2. three.js
+   Copyright 2010-2024 three.js authors. MIT License (vendor/gf180-ws-run3/LICENSE-three.txt).
+   Bundled into the published viewer pages.
+
+3. Board design
+   TinyTapeout/breakout-pcb, breakout-gf-cob (https://github.com/TinyTapeout/breakout-pcb),
+   Apache License 2.0. Rendered into site/models/board.glb.
+
+4. KiCad 3D models
+   Meshes of KiCad library parts (capacitors, resistors, SOT-23-5, DFN-8, pin header) from
+   https://gitlab.com/kicad/libraries/kicad-packages3D, licensed CC-BY-SA 4.0 with the KiCad
+   libraries exception (https://www.kicad.org/libraries/license/), which allows their use in
+   designs and generated files without the share-alike terms applying to them.
+
+5. Hirose DF12 connector models
+   Meshes tessellated from the Hirose DF12NB-50DS-0.5V(51) and DF12NB-60DS-0.5V(51) STEP models
+   embedded in the breakout-gf-cob board file. Hirose Electric Co., Ltd. CAD data; Hirose's
+   terms for redistributing derived models have not yet been checked.
+
+6. TTBOAT26 die
+   data/ttboat26_die.json, data/ttboat26_die.jpg and data/ttboat26_die_metal5.png are derived
+   from the TTBOAT26 final layout (release tapeout-ws2612 of
+   https://github.com/TinyTapeout/tinytapeout-boat-26, Apache License 2.0). The die carries
+   designs and artwork by the TTBOAT26 project authors; see that repository for each project
+   and its authors.

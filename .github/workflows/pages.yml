@@ -1,0 +1,63 @@
+name: Build and deploy viewer
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+env:
+  BREAKOUT_PCB_COMMIT: 91a2bf189b53b0523ef83e2edc4d76c770e7d5b4
+
+jobs:
+  build:
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/checkout@v7
+        with:
+          repository: TinyTapeout/breakout-pcb
+          ref: ${{ env.BREAKOUT_PCB_COMMIT }}
+          path: breakout-pcb
+
+      - uses: astral-sh/setup-uv@v10.4.2
+
+      - name: KiCad model cache
+        uses: actions/cache@v6
+        with:
+          path: .cache
+          key: kicad-models-${{ hashFiles('scripts/prepare_models.py') }}
+
+      - name: Build site
+        env:
+          VIEWER_REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          uv venv -p 3.11 .venv
+          uv pip install -p .venv -r requirements.txt
+          .venv/bin/python scripts/prepare_models.py breakout-pcb/breakout-gf-cob/breakout-gf-cob.kicad_pcb build
+          .venv/bin/python scripts/build.py build site
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-26.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
